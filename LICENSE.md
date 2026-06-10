@@ -1,4 +1,4 @@
-# 
+# Open Source MetaGPT extensions. Avec interface conviviale et synchronisation cloud — optimisé pour des performances et une efficacité maximales.
 
 
 
